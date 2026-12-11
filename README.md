@@ -1,3 +1,8 @@
+<!-- ALIBODAMA_PROJECT_PREVIEW -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Alibodama/Alibodama/main/assets/projects/alireza-pn.svg" width="100%" alt="alireza pn — ALIBODAMA project preview" />
+</div>
+
 # 🦇 AlirezaPanel — KataBump Edition
 
 <p align="center">
